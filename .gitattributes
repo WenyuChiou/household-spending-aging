@@ -1,0 +1,8 @@
+# The published manifest covers the exact bytes, including original line endings.
+study/** -text
+*.zip binary
+LICENSE -text
+NOTICE -text
+/README.md text eol=lf
+/CITATION.cff text eol=lf
+/verify.py text eol=lf

@@ -1,0 +1,73 @@
+{
+  "model": "gemma4:12b",
+  "runtime_digest": "4eb23ef187e2c5462566d6a1d3bbbc2f1346d0b4327cbb66d58fffbcc9b2b05c",
+  "temperature": 0.7,
+  "categories": [
+    "housing",
+    "groceries",
+    "food_away",
+    "transportation",
+    "healthcare",
+    "insurance_pensions",
+    "entertainment",
+    "other"
+  ],
+  "quarters": [
+    "2026 Q1",
+    "2026 Q2",
+    "2026 Q3",
+    "2026 Q4",
+    "2027 Q1",
+    "2027 Q2",
+    "2027 Q3",
+    "2027 Q4",
+    "2028 Q1",
+    "2028 Q2",
+    "2028 Q3",
+    "2028 Q4",
+    "2029 Q1",
+    "2029 Q2",
+    "2029 Q3",
+    "2029 Q4",
+    "2030 Q1",
+    "2030 Q2",
+    "2030 Q3",
+    "2030 Q4"
+  ],
+  "households": 500,
+  "seeds": [
+    42,
+    1729,
+    4099,
+    8191,
+    16381
+  ],
+  "accepted_target": 50000,
+  "macro_path": "cbo",
+  "initial_state": "archived household histories from 2025 Q1 through 2025 Q4",
+  "inference_options": {
+    "temperature": 0.7,
+    "num_ctx": 2048,
+    "num_predict": 96
+  },
+  "seed_recipe": "SHA-256 of experiment seed, household ID and quarter; explicit per-call Ollama seed",
+  "counterfactual": "same forecast for every age mix within each seed, aggregated with different weights",
+  "age_shifts_pp": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "fixed_65_plus_share": 0.28215505518735,
+  "price_feedback": false,
+  "pins": {
+    "joint_ensemble_runner": "a9b9287e9217ff1904a9b6d61d6352e2c1537d51b59b01dbc96aeaf236acd868",
+    "macro_driver": "234878d31d80982f9495aa006d9e074da8b6000c29005c1eaf8de2b73ef9e466",
+    "cbo_path": "c2938bf4fb0af459b610fa759abfa5baab3e5f7d3a0a5244f78f18eac05098c4",
+    "starting_profiles": "e2817393e26a9a77839938bced30aa8dd65e9bb933476611477fb747f24b3a41",
+    "population_weights": "abc308e5a8cbcb534c11ca9dc3aaf2fd890f9d7279cf143935f1020b229a7adb",
+    "old_design": "94e93edf9087333bf56c91fd78bb7db218aca081e1315dd3c0dbf14a8f53444c",
+    "runtime_digest": "4eb23ef187e2c5462566d6a1d3bbbc2f1346d0b4327cbb66d58fffbcc9b2b05c",
+    "renderer": "b442271abb7b2f9bf996b4f4af99d1a2b94b801e2e27e3582ee1de6d78d54688"
+  }
+}

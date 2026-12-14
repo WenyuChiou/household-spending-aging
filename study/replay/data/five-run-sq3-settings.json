@@ -1,0 +1,13 @@
+{
+  "request_rules_sha256": "9a890f9699c02fde44953090eb5160afe36e97620f5c962e283512671f00a66b",
+  "design_sha256": "da64ecb85e11f2c43204abebe3ecc0fd655e294938f60f229b03c25444986bd1",
+  "guided_prompt_sha256": "4ae75ff6c4be10a14bee470eed3e196a8c48a3ab04bb7b1cb0b105572b703e77",
+  "model_sha256": "4eb23ef187e2c5462566d6a1d3bbbc2f1346d0b4327cbb66d58fffbcc9b2b05c",
+  "generation_options": {
+    "temperature": 0.7,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 48
+  },
+  "runtime_parallel": 4
+}

@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+reproduced-sq1/
+household-spending-run-inputs.zip
+study/run-inputs-manifest.json
+study/RUN-INPUTS.md
+# Keep prepared inputs and local household outputs outside future commits.
+/study/simulation/**/data/
+/study/simulation/**/*.json
+/study/simulation/**/group-starts-and-profile-summary.csv
+/study/simulation/**/sampled-households.csv
+/study/simulation/**/quarterly-spending.csv
+/study/simulation/**/drivers.csv
+/study/simulation/**/fuel-anchor-summary.csv
+/study/simulation/**/region-age-anchor-fit.csv
+/study/simulation/**/vehicle-fuel-*.csv
+/study/simulation/**/*.jsonl
+/study/simulation/**/*.sqlite*

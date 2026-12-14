@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using this research software."
+title: "Household spending under population aging"
+type: software
+authors:
+  - family-names: Chiou
+    given-names: Wenyu
+  - family-names: Deng
+    given-names: Hongyu
+repository-code: "https://github.com/WenyuChiou/household-spending-aging"
+url: "https://www.alphaxiv.org/abs/2612.llm-household-spending-aging"
+preferred-citation:
+  type: generic
+  title: "Simulating U.S. Household Spending Under Population Aging Using Large Language Models"
+  authors:
+    - family-names: Chiou
+      given-names: Wenyu
+    - family-names: Deng
+      given-names: Hongyu
+  year: 2026
+  url: "https://www.alphaxiv.org/abs/2612.llm-household-spending-aging"
+  notes: "Preprint on alphaXiv"

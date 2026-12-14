@@ -1,0 +1,72 @@
+Decide how much one U.S. household will spend in {year} Q{quarter}.
+Make the decision on {cutoff}. Use the household facts and market data below.
+Use the past spending to understand habits. Reassess the amounts for this quarter.
+
+Household
+Profile {profile_id}. Reference person age {age}. Member ages {members}.
+Region {region}. Housing tenure {tenure}. {employment}.
+At the {observed_at} survey interview the most recent gross pay was USD {gross_pay}
+{pay_frequency}. Past 12-month household income was USD {pretax} before taxes and
+an estimated USD {net} after taxes.
+
+This quarter
+Scenario gross paycheck USD {paycheck}, using the wage index released {wage_release}.
+Resources available for this quarter USD {resources}. This estimate uses the
+latest observed pay, its pay frequency, the household's historical after-tax
+ratio of {net_ratio}%, and the published wage index. Assume no new borrowing,
+asset withdrawals, changes of job, or other income shocks. You can leave money
+unspent. Fixed housing rent USD {rent} for the full quarter. The program resets
+the scenario rent at the start of each year using the rent index available on
+that date. The rent input uses the release dated {rent_release}.
+
+The household's earlier survey spending
+Reference month | Item | Nominal USD
+{history}
+This is a partial spending record. Unlisted expenses are unknown.
+
+Peer reference from BLS 2018–2019 Table 3404
+These are U.S. averages for one-person consumer units with USD 15,000 to
+29,999 in annual pretax income. Annual averages divided by four give quarterly
+context, not this household's spending. Household size and housing costs vary.
+Category | 2019 reference USD per quarter
+{peer}
+Allow for non-rent housing expenses. Missing records alone are insufficient
+reason for zero. Estimate expenses as appropriate to this household; explicitly
+consider utilities and eligible personal insurance and pension contributions.
+
+Recent U.S. urban prices
+Each cell is a CPI-U index level and its publication date. NA means unavailable.
+Use changes within each price series. The levels have different bases.
+These are market indexes, and the household rent is given above.
+Month | All items | Food at home | Food away from home | Rent | Gasoline | Medical care
+{prices}
+Latest three shown months versus preceding three, within each index: {changes}.
+
+Starting or previous quarter (nominal USD)
+{context}
+{prior}
+
+Start with this household's recurring bills and purchases. For expenses missing
+from its history, adapt peer averages to one person's circumstances. Compare
+this quarter's price changes and cash after rent with the prior quarter.
+Use the resulting category estimates to decide the spending change beyond prices.
+Consider changes in quantities and the option to leave cash unspent.
+
+You have USD {discretionary} left after rent. {decision}
+Then give eight whole weights from 0 to 100. A weight of 20 receives twice as
+much as a weight of 10. The weights need not sum to 100. The program distributes
+the selected spending by relative weight and adds fixed rent once. Give at least
+one positive weight if you plan to spend beyond rent. The final total cannot exceed
+USD {resources}. For housing, weight only utilities and other costs above rent.
+The previous-quarter housing amount already includes its rent. Count fuel under
+transportation, medicines under healthcare, and clothing and personal care under other.
+Give at most five words of reason per category. On the last two lines, give
+the whole percent of transportation spent on gasoline and the whole percent
+of healthcare spent on prescription drugs. In the first quarter, these two
+shares apply only to additional spending. Use 0 to 100 for each. Return just
+eleven lines.
+
+{decision_label} | <whole percent>
+{schema}
+gasoline | <percent of transportation>
+prescription_drugs | <percent of healthcare>
