@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<title>How does an aging population change what families spend? — Wenyu Chiou and Hongyu Deng</title>
+<defs>
+ <radialGradient id="bg" cx="90%" cy="10%" r="120%"><stop stop-color="#164750"/><stop offset=".76" stop-color="#081619"/></radialGradient>
+ <pattern id="dot" width="31" height="31" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.35" fill="#bde4e5" fill-opacity=".17"/></pattern>
+ <clipPath id="disc"><circle cx="240" cy="240" r="239"/></clipPath>
+</defs>
+<rect x="-40" width="1360" height="640" fill="url(#bg)"/>
+<path d="M-40 0H1320V640H-40Z" fill="url(#dot)"/>
+<g fill="none" stroke="#f7d67f" opacity=".19" stroke-width="1.2" transform="translate(973 316) rotate(-34)">
+<ellipse rx="307" ry="248"/>
+<ellipse rx="338" ry="267"/>
+<ellipse rx="369" ry="286"/>
+<ellipse rx="400" ry="305"/>
+<ellipse rx="431" ry="324"/>
+<ellipse rx="462" ry="343"/>
+<ellipse rx="493" ry="362"/>
+<ellipse rx="524" ry="381"/>
+<ellipse rx="555" ry="400"/>
+<ellipse rx="586" ry="419"/>
+<ellipse rx="617" ry="438"/>
+</g>
+<g transform="translate(736 80)">
+<circle r="241" cx="240" cy="240" fill="#10323a" stroke="#f7d67f" stroke-opacity=".48" stroke-width="2"/>
+<g clip-path="url(#disc)">
+<g stroke="#0a2329" stroke-width="7">
+  <circle cx="93" cy="218" r="45" fill="#f7d67f"/><path d="M10 358a83 83 0 0 1 166 0" fill="#f7d67f"/>
+  <circle cx="391" cy="219" r="45" fill="#d3d0fb"/><path d="M308 358a83 83 0 0 1 166 0" fill="#d3d0fb"/>
+  <path d="M102 358v-15a136 136 0 0 1 272 0v15" fill="#8de4e6"/>
+  <circle cx="238" cy="135" r="77" fill="#ecf4f2"/>
+  <path d="M163 129q33-60 75-31q41-29 75 31" stroke="none" fill="#92b6b6"/>
+  <g fill="none" stroke-width="6"><circle cx="208" cy="145" r="20"/><circle cx="268" cy="145" r="20"/>
+  <path d="M228 145h20m-32 33q22 16 44 0"/></g>
+  </g>
+  <g stroke="#0a2329" stroke-width="6">
+  <rect x="123" y="284" width="203" height="110" rx="9" fill="#5da1a3"/>
+<rect x="134" y="272" width="203" height="110" rx="9" fill="#5da1a3"/>
+<rect x="145" y="260" width="203" height="110" rx="9" fill="#ecf4f2"/>
+  <path d="M171 288h24m101 0h24m-149 55h24m101 0h24"/><circle cx="246" cy="315" r="37" fill="#f7d67f"/>
+  </g><text x="246" y="333" fill="#0a2329" font-size="51" font-family="Arial" font-weight="bold" text-anchor="middle">$</text>
+</g></g>
+<g font-family="Arial, sans-serif">
+<rect x="78" y="80" width="51" height="6" rx="3" fill="#f7d67f"/>
+<text x="148" y="94" fill="#f7d67f" font-size="30" font-weight="bold" letter-spacing="1">U.S. HOUSEHOLD SPENDING</text>
+<text x="74" y="273.25" font-size="61" font-weight="bold" letter-spacing="-1.6" fill="#ecf4f2">How does an aging</text>
+<text x="74" y="344.25" font-size="61" font-weight="bold" letter-spacing="-1.6" fill="#ecf4f2">population change</text>
+<text x="74" y="415.25" font-size="61" font-weight="bold" letter-spacing="-1.6" fill="#f7d67f">what families spend?</text>
+<text x="78" y="560" font-size="30" fill="#c2d7d7">Wenyu Chiou and Hongyu Deng</text>
+</g>
+</svg>
